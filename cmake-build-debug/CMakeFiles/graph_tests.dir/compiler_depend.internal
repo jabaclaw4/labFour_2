@@ -380,9 +380,11 @@ CMakeFiles/graph_tests.dir/tests/lazy/LazyAlgorithmsTests.cpp.obj
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wchar.h
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wctype.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h
@@ -1004,9 +1006,10 @@ CMakeFiles/graph_tests.dir/tests/regular/DijkstraTests.cpp.obj
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wchar.h
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wctype.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h
@@ -1417,14 +1420,12 @@ CMakeFiles/graph_tests.dir/tests/regular/SccTests.cpp.obj
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/vadefs.h
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wchar.h
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wctype.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/PriorityQueue.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/ResultInfo.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/SparseMatrix.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/Graph.h

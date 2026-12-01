@@ -20,7 +20,7 @@
 #include "algorithms/Tarjan.h"
 #include "graph/GraphGenerator.h"
 #include "visualization/HtmlVisualizer.h"
-
+//переписать гуи с библиотеками
 namespace {
 
     const int CANVAS_W = 680;  // ширина области рисования, правее лежит панель управления

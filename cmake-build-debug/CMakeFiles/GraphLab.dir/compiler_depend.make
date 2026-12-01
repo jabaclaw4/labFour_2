@@ -458,9 +458,11 @@ CMakeFiles/GraphLab.dir/src/gui/GuiApp.cpp.obj: C:/Users/jabaclaw4/CLionProjects
   C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypes.h \
   C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypesbase.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h \
-  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h \
-  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h \
-  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h \
@@ -960,8 +962,8 @@ CMakeFiles/GraphLab.dir/src/main.cpp.obj: C:/Users/jabaclaw4/CLionProjects/labFo
   C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypes.h \
   C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypesbase.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h \
-  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h \
-  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h \
@@ -972,7 +974,9 @@ CMakeFiles/GraphLab.dir/src/main.cpp.obj: C:/Users/jabaclaw4/CLionProjects/labFo
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/GraphGenerator.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IEdge.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IGraph.h \
-  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h \
+  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/benchmark/Benchmark.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/LazyGraph.h \
   C:/Users/jabaclaw4/CLionProjects/labFour_2/src/gui/GuiApp.h \
@@ -1297,8 +1301,6 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/1
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ranges_uninitialized.h:
 
-C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h:
-
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/sec_api/stdio_s.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ranges_util.h:
@@ -1357,6 +1359,8 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/1
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_pair.h:
 
+C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h:
+
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/pshpack4.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_tempbuf.h:
@@ -1398,6 +1402,8 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/e
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/basic_file.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/vector.tcc:
+
+C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/tr1/ell_integral.tcc:
 
@@ -1546,6 +1552,8 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/1
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/tuple:
+
+C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/type_traits:
 
@@ -1721,6 +1729,8 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/c
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/corecrt_stdio_config.h:
 
+C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h:
+
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/datetimeapi.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/dde.h:
@@ -1764,6 +1774,8 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/s
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/locale.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/lzexpand.h:
+
+C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/malloc.h:
 
@@ -1895,8 +1907,6 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/s
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/sys/timeb.h:
 
-C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h:
-
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/sysinfoapi.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/threadpoollegacyapiset.h:
@@ -1938,8 +1948,6 @@ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/w
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/winsmcrd.h:
 
 C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/winspool.h:
-
-C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h:
 
 C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h:
 

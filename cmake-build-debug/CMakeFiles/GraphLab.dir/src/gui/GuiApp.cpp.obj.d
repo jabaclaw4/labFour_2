@@ -378,14 +378,14 @@ CMakeFiles/GraphLab.dir/src/gui/GuiApp.cpp.obj: \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator_args.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/tuple \
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h \
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h \
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h \
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h \
+ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/utility \
+ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_relops.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h \
- C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/utility \
- C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_relops.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/ResultInfo.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IGraph.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IEdge.h \
@@ -450,8 +450,10 @@ CMakeFiles/GraphLab.dir/src/gui/GuiApp.cpp.obj: \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward/auto_ptr.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ranges_uninitialized.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_memory_defs.h \
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h \
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h \
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/PriorityQueue.h \
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/GraphGenerator.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/random \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstdint \

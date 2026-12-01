@@ -408,14 +408,14 @@ CMakeFiles/GraphLab.dir/src/main.cpp.obj: \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/winsvc.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/mcx.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/imm.h \
- C:\Users\jabaclaw4\CLionProjects\labFour_2\src\algorithms/DijkstraAlgorithms.h \
+ C:\Users\jabaclaw4\CLionProjects\labFour_2\src\algorithms/ArrayDijkstra.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h \
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h \
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h \
+ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/utility \
+ C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_relops.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h \
- C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/utility \
- C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_relops.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/ResultInfo.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IGraph.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IEdge.h \
@@ -442,8 +442,10 @@ CMakeFiles/GraphLab.dir/src/main.cpp.obj: \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ranges_algobase.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_memory_defs.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/execution_defs.h \
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h \
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h \
+ C:\Users\jabaclaw4\CLionProjects\labFour_2\src\algorithms/HeapDijkstra.h \
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/PriorityQueue.h \
+ C:\Users\jabaclaw4\CLionProjects\labFour_2\src\algorithms/Tarjan.h \
  C:\Users\jabaclaw4\CLionProjects\labFour_2\src\benchmark/Benchmark.h \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/chrono \
  C:/Program\ Files/JetBrains/CLion2024.1.4/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \

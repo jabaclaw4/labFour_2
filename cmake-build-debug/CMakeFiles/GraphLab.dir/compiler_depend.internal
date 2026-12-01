@@ -459,9 +459,11 @@ CMakeFiles/GraphLab.dir/src/gui/GuiApp.cpp.obj
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypes.h
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypesbase.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h
@@ -962,8 +964,8 @@ CMakeFiles/GraphLab.dir/src/main.cpp.obj
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypes.h
  C:/Program Files/JetBrains/CLion2024.1.4/bin/mingw/x86_64-w64-mingw32/include/wtypesbase.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmDetail.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/GraphAlgorithmsBase.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithms.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/AlgorithmTypes.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/IGraphAlgorithm.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Common.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/Concepts.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/core/DynamicArray.h
@@ -974,7 +976,9 @@ CMakeFiles/GraphLab.dir/src/main.cpp.obj
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/GraphGenerator.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IEdge.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/IGraph.h
- C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/DijkstraAlgorithms.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/ArrayDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/HeapDijkstra.h
+ C:/Users/jabaclaw4/CLionProjects/labFour_2/src/algorithms/Tarjan.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/benchmark/Benchmark.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/graph/LazyGraph.h
  C:/Users/jabaclaw4/CLionProjects/labFour_2/src/gui/GuiApp.h
